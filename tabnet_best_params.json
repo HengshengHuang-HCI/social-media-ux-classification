@@ -1,0 +1,8 @@
+{
+    "n_d": 8,
+    "n_a": 8,
+    "n_steps": 3,
+    "gamma": 2.0,
+    "lambda_sparse": 0.0001,
+    "momentum": 0.03
+}
