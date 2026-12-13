@@ -1,0 +1,17 @@
+# Local research data and generated results
+*.csv
+*.xlsx
+*.xls
+matrices/
+data/
+
+# Python environments and local settings
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
+.vscode/
+.idea/
